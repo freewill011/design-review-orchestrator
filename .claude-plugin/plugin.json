@@ -1,0 +1,8 @@
+{
+  "name": "design-review-orchestrator",
+  "description": "Multi-agent orchestrator for program design review. Routes code files to specialized sub-agents for structure analysis, refactoring suggestions, test planning, and documentation improvement.",
+  "author": {
+    "name": "User",
+    "email": ""
+  }
+}
